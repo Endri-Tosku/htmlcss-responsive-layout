@@ -59,12 +59,25 @@
         width: 30%;
     }
 
+    .social-networks .btn {
+        width: calc(100% / 5);
+        padding: 10px;
+    }
+
     .social-networks button {
         display: flex;
         gap: 0.2em;
+        justify-content: center;
     }
 
     .social-networks .label {
         display: block;
+    }
+
+    footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        text-align: left;
     }
 }
