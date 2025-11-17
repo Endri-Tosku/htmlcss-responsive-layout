@@ -3,7 +3,7 @@
 /* media screen tablet */
 @media screen and (min-width:768px) {
 
-    #logo .recipe-origin .ads {
+    #topbar {
         display: block;
     }
 
@@ -29,7 +29,7 @@
         margin-right: 10px;
     }
 
-    .quick-notes > ul {
+    .quick-notes>ul {
         display: flex;
         flex-wrap: wrap;
         justify-content: space-between;
@@ -42,6 +42,29 @@
 
 
 /* media screen display */
-@media screen and (max-width: 992px) {
+@media screen and (min-width: 992px) {
+    .recipe-name {
+        font-size: 35px;
+    }
 
+    .recipe-card {
+        display: flex;
+    }
+
+    .recipe-video {
+        width: 70%;
+    }
+
+    .recipe-info {
+        width: 30%;
+    }
+
+    .social-networks button {
+        display: flex;
+        gap: 0.2em;
+    }
+
+    .social-networks .label {
+        display: block;
+    }
 }
